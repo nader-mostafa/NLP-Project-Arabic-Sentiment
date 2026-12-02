@@ -19,13 +19,13 @@ The goal is to predict the sentiment of an Arabic tweet. Every team member fine-
 
 | Model | Notebook | Owner |
 |---|---|---|
-| TF-IDF + Logistic Regression (baseline) | `01_data_and_baseline` | Nader Mostafa |
+| TF-IDF + Logistic Regression (baseline) | `01_data_and_baseline` | Nader Mostafa | Youssef Ibrahim |
 | AraBERT | `02_arabert` | Nader Mostafa |
-| MARBERT | `03_marbert` | add name |
-| CAMeLBERT | `04_camelbert` | add name |
-| mBERT | `05_mbert` | add name |
-| XLM-R | `06_xlmr` | add name |
-| Final comparison on the test set | `07_final_comparison` | add name |
+| MARBERT | `03_marbert` | Youssef Ibrahim|
+| CAMeLBERT | `04_camelbert` | Hana Hamam |
+| mBERT | `05_mbert` | Naja Mahmoud |
+| XLM-R | `06_xlmr` | Mohamed Abdallah |
+| Final comparison on the test set | `07_final_comparison` | Naja Mahmoud|
 
 ## Dataset
 **ArSAS: An Arabic Speech-Act and Sentiment Corpus of Tweets** (18,678 tweets, three sentiment labels).
@@ -53,7 +53,7 @@ Main columns: `Tweet_text` (original tweet), `clean` (cleaned text used by the m
 ```
 .
 ├── data/
-│   ├── raw/arsas_raw.csv        # original dataset, unchanged
+│   ├
 │   ├── train.csv                # cleaned training split
 │   ├── validation.csv           # cleaned validation split
 │   └── test.csv                 # cleaned test split (held out)
